@@ -1,0 +1,159 @@
+@media (max-width: 500px) {
+    .font_detail {
+        font-size: 13px;
+    }
+    .font_body {
+        font-size: 15px;
+    }
+    .font_h3 {
+        font-size: 2rem;
+    }
+    .font_h2 {
+        font-size: 2.8rem;
+    }
+    .font_h1 {
+        font-size: 3.6rem;
+    }
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    /* SECTION 1 */
+    #section1 {
+        background-image: url("../img/work/mobile1.png");
+    }
+    /* SECTION 2 */
+    #section2 {
+        margin: 128px 0;
+    }
+    #section2 .container p {
+        margin: 30px 0 0 0;
+        width: 100%;
+    }
+    /* SECTION 3 */
+    #section3 {
+        margin-bottom: 128px;
+    }
+    #section3 .s3web {
+        display: none;
+    }
+    #section3 .s3mobile {
+        display: block;
+        width: 100%;
+    }
+    #section3 .container h2 {
+        margin: 64px 0 32px 0;
+    }
+    #section3 .container p {
+        margin: 0;
+        width: 100%;
+        text-align: justify;
+    }
+    /* SECTION 4 */
+    #section4 {
+        margin: 128px 0;
+    }
+    #section4 .container > p {
+        width: 100%;
+        text-align: justify;
+        margin: 0 0 32px 0;
+    }
+    #section4 .container .s4frame {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    #section4 .container .s4frame .s4box {
+        width: calc(50% - 8px);
+    }
+    #section4 .container .s4frame .s4box h3 {
+        margin-top: 16px;
+    }
+
+    /* SECTION 5 */
+    #section5 {
+        margin: 128px 0;
+    }
+    #section5 .container .s5frame {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    #section5 .container .s5frame .s5box {
+        width: 100%;
+        height: 200px;
+    }
+    #section5 .container .s5frame .s5box .s5txt_up {
+        left: 16px;
+        top: 16px;
+    }
+    #section5 .container .s5frame .s5box .s5txt_up p {
+        font-size: 13px;
+    }
+    #section5 .container .s5frame .s5box .s5txt_up span {
+        margin-right: 8px;
+    }
+    #section5 .container .s5frame .s5box .s5txt_up .s5colorname {
+        margin-bottom: 8px;
+    }
+    #section5 .container .s5frame .s5box .s5txt_down {
+        right: 16px;
+        left: unset;
+        bottom: 16px;
+    }
+    /* SECTION 6 */
+    #section6 .container .logo_area {
+        height: 600px;
+        background-image: url("../logo/logo_area_mobile.png");
+    }
+    #section6 .container p {
+        width: 100%;
+        text-align: justify;
+        margin: 32px auto 64px auto;
+        color: #444;
+    }
+    #section6 .container .s6frame {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+    #section6 .container .s6frame .s6box {
+        width: calc(50% - 8px);
+    }
+    #section6 .container .s6frame .s6box:last-child {
+        width: 100%;
+    }
+    #section6 .container .s6frame .s6box span {
+        margin-top: 16px;
+    }
+    /* SECTION 7 */
+    #section7 {
+        margin: 128px 0;
+    }
+    #section7 .container .s7_web .s7_horizontal {
+        height: 208px;
+        margin-bottom: 16px;
+        background-size: cover;
+    }
+    #section7 .container .s7_web .s7_web_vertical_frame {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    #section7 .container .s7_web .s7_web_vertical_frame .s7_web_vertical {
+        height: 600px;
+        background-size: cover;
+        margin-bottom: 16px;
+    }
+    /* SECTION 7 IMAGE */
+    #section7 .container .s7_web .s7img1 {
+        height: 600px;
+        background-image: url("../logo/logofull_area_mobile.png");
+    }
+    /* SECTION 7 HOVER */
+    #section7 .container .s7_web .s7_horizontal:hover {
+        background-size: cover;
+    }
+    #section7 .container .s7_web .s7_web_vertical_frame .s7_web_vertical:hover {
+        background-size: cover;
+    }
+    /* SECTION 8 */
+}
