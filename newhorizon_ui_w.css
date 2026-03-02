@@ -149,7 +149,7 @@ body {
 #section1 {
     width: 100%;
     height: 880px;
-    background-image: url("../img/work/1920_1080_2.png");
+    background-image: url("./img/work/1920_1080_2.png");
     background-size: cover;
     background-position: center center;
     position: relative;
@@ -206,13 +206,13 @@ body {
     background-size: cover;
 }
 #section2 .container .s2frame .s2img_1 {
-    background-image: url("../img/work/387_500_2.png");
+    background-image: url("./img/work/387_500_2.png");
 }
 #section2 .container .s2frame .s2img_2 {
-    background-image: url("../img/work/387_500_3.png");
+    background-image: url("./img/work/387_500_3.png");
 }
 #section2 .container .s2frame .s2img_3 {
-    background-image: url("../img/work/387_500_1.png");
+    background-image: url("./img/work/387_500_1.png");
 }
 
 /* SECTION 3 */
@@ -278,10 +278,10 @@ body {
 /* SECTION 4 IMAGE */
 
 #section4 .container .s4frame .s4img_1 {
-    background-image: url("../img/work/590_400_1.png");
+    background-image: url("./img/work/590_400_1.png");
 }
 #section4 .container .s4frame .s4img_2 {
-    background-image: url("../img/work/590_400_2.png");
+    background-image: url("./img/work/590_400_2.png");
 }
 
 /* SECTION 4 TEXT */
@@ -332,22 +332,22 @@ body {
 #section5 .container .s5frame .s5box_num1 {
     width: 66.66%;
     height: 100%;
-    background-image: url("../img/work/793_500_1.png");
+    background-image: url("./img/work/793_500_1.png");
 }
 #section5 .container .s5frame .s5box_num2 {
     width: 33.33%;
     height: 100%;
-    background-image: url("../img/work/387_500_4.png");
+    background-image: url("./img/work/387_500_4.png");
 }
 #section5 .container .s5frame .s5box_num3 {
     width: 50%;
     height: 100%;
-    background-image: url("../img/work/590_500_1.png");
+    background-image: url("./img/work/590_500_1.png");
 }
 #section5 .container .s5frame .s5box_num4 {
     width: 50%;
     height: 100%;
-    background-image: url("../img/work/590_500_2.png");
+    background-image: url("./img/work/590_500_2.png");
 }
 #section5 .container .s5frame .s5box:hover a {
     opacity: 1;
@@ -370,7 +370,7 @@ body {
     color: #fff;
 }
 #section5 .container .s5frame .s5box a div {
-    background-image: url("../img/aroow_web.png");
+    background-image: url("./img/aroow_web.png");
     width: 40px;
     height: 40px;
     background-size: contain;
@@ -409,16 +409,16 @@ body {
 }
 /* SECTION 6 IMAGE */
 #section6 .container .s6box1 {
-    background-image: url("../img/work/285_600_4.png");
+    background-image: url("./img/work/285_600_4.png");
 }
 #section6 .container .s6box2 {
-    background-image: url("../img/work/285_600_3.png");
+    background-image: url("./img/work/285_600_3.png");
 }
 #section6 .container .s6box3 {
-    background-image: url("../img/work/285_600_2.png");
+    background-image: url("./img/work/285_600_2.png");
 }
 #section6 .container .s6box4 {
-    background-image: url("../img/work/285_600_1.png");
+    background-image: url("./img/work/285_600_1.png");
 }
 /* SECTION 6 HIDE BOX */
 #section6 .container .s6box:hover .s6back {
@@ -520,7 +520,7 @@ body {
     display: flex;
     align-items: center;
     height: 400px;
-    background-image: url("../img/work/1200_400.png");
+    background-image: url("./img/work/1200_400.png");
     background-size: cover;
     text-align: center;
     justify-content: center;

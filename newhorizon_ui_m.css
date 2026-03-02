@@ -53,7 +53,7 @@
         display: block;
         width: 20px;
         height: 20px;
-        background-image: url("../img/menu_mobile.png");
+        background-image: url("./img/menu_mobile.png");
         background-size: contain;
     }
     /* 모바일 메뉴 */
@@ -76,7 +76,7 @@
         display: block;
         width: 20px;
         height: 20px;
-        background-image: url("../img/menu_close.png");
+        background-image: url("./img/menu_close.png");
         background-size: contain;
     }
     .menu_mobile_open #nav {
@@ -111,7 +111,7 @@
 
     #section1 {
         height: 100dvh;
-        background-image: url("../img/work/400_800_1.png");
+        background-image: url("./img/work/400_800_1.png");
         top: 60px;
     }
     #section1 .container {
@@ -149,13 +149,13 @@
         margin-bottom: 16px;
     }
     #section2 .container .s2frame .s2img_1 {
-        background-image: url("../img/work/370_400_2.png");
+        background-image: url("./img/work/370_400_2.png");
     }
     #section2 .container .s2frame .s2img_2 {
-        background-image: url("../img/work/370_400_1.png");
+        background-image: url("./img/work/370_400_1.png");
     }
     #section2 .container .s2frame .s2img_3 {
-        background-image: url("../img/work/370_400_3.png");
+        background-image: url("./img/work/370_400_3.png");
         margin-bottom: 0;
     }
 
@@ -236,10 +236,10 @@
     /* SECTION 4 IMAGE */
 
     #section4 .container .s4frame .s4img_1 {
-        background-image: url("../img/work/370_400_4.png");
+        background-image: url("./img/work/370_400_4.png");
     }
     #section4 .container .s4frame .s4img_2 {
-        background-image: url("../img/work/370_400_5.png");
+        background-image: url("./img/work/370_400_5.png");
     }
     #section4 .container .s4frame .s4img {
         width: 100%;
@@ -265,22 +265,22 @@
     #section5 .container .s5frame .s5box_num1 {
         width: 100%;
         height: 500px;
-        background-image: url("../img/work/370_500_1.png");
+        background-image: url("./img/work/370_500_1.png");
     }
     #section5 .container .s5frame .s5box_num2 {
         width: 100%;
         height: 300px;
-        background-image: url("../img/work/370_300_1.png");
+        background-image: url("./img/work/370_300_1.png");
     }
     #section5 .container .s5frame .s5box_num3 {
         width: 100%;
         height: 500px;
-        background-image: url("../img/work/370_500_2.png");
+        background-image: url("./img/work/370_500_2.png");
     }
     #section5 .container .s5frame .s5box_num4 {
         width: 100%;
         height: 300px;
-        background-image: url("../img/work/370_300_2.png");
+        background-image: url("./img/work/370_300_2.png");
     }
     #section5 .container .s5frame .s5box a h2 {
         bottom: 16px;
@@ -288,7 +288,7 @@
         color: #fff;
     }
     #section5 .container .s5frame .s5box a div {
-        background-image: url("../img/aroow_mobile.png");
+        background-image: url("./img/aroow_mobile.png");
         width: 20px;
         height: 20px;
         background-size: contain;
@@ -324,16 +324,16 @@
     }
     /* SECTION 6 IMAGE */
     #section6 .container .s6box1 {
-        background-image: url("../img/work/370_200_1.png");
+        background-image: url("./img/work/370_200_1.png");
     }
     #section6 .container .s6box2 {
-        background-image: url("../img/work/370_200_4.png");
+        background-image: url("./img/work/370_200_4.png");
     }
     #section6 .container .s6box3 {
-        background-image: url("../img/work/370_200_3.png");
+        background-image: url("./img/work/370_200_3.png");
     }
     #section6 .container .s6box4 {
-        background-image: url("../img/work/370_200_2.png");
+        background-image: url("./img/work/370_200_2.png");
     }
     /* SECTION 7*/
     #section7 {
@@ -406,7 +406,7 @@
         margin-top: 128px;
     }
     #section9 .container {
-        background-image: url("../img/work/370_370.png");
+        background-image: url("./img/work/370_370.png");
         background-size: cover;
         text-align: center;
         justify-content: center;
