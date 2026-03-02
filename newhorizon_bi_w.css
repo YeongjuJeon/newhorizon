@@ -58,7 +58,7 @@ body {
 #section1 {
     width: 100%;
     height: 100dvh;
-    background-image: url("../img/work/mockup_1920_6.png");
+    background-image: url("./img/work/mockup_1920_6.png");
     background-position: bottom;
     background-repeat: no-repeat;
     background-size: cover;
@@ -211,7 +211,7 @@ body {
 #section6 .container .logo_area {
     width: 100%;
     height: 675px;
-    background-image: url("../logo/logo_area_web.png");
+    background-image: url("./logo/logo_area_web.png");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -278,31 +278,31 @@ body {
 }
 /* SECTION 7 IMAGE */
 #section7 .container .s7_web .s7img1 {
-    background-image: url("../logo/logofull_area_web.png");
+    background-image: url("./logo/logofull_area_web.png");
 }
 #section7 .container .s7_web .s7img2 {
-    background-image: url("../img/work/mockup_1920_3.png");
+    background-image: url("./img/work/mockup_1920_3.png");
 }
 #section7 .container .s7_web .s7img3 {
-    background-image: url("../img/work/mockup_1920_5.png");
+    background-image: url("./img/work/mockup_1920_5.png");
 }
 #section7 .container .s7_web .s7img4 {
-    background-image: url("../img/work/mockup_1280_1.png");
+    background-image: url("./img/work/mockup_1280_1.png");
 }
 #section7 .container .s7_web .s7img5 {
-    background-image: url("../img/work/mockup_1280_5.png");
+    background-image: url("./img/work/mockup_1280_5.png");
 }
 #section7 .container .s7_web .s7img6 {
-    background-image: url("../img/work/mockup_1920_1.png");
+    background-image: url("./img/work/mockup_1920_1.png");
 }
 #section7 .container .s7_web .s7img7 {
-    background-image: url("../img/work/mockup_1280_3.png");
+    background-image: url("./img/work/mockup_1280_3.png");
 }
 #section7 .container .s7_web .s7img8 {
-    background-image: url("../img/work/mockup_1280_2.png");
+    background-image: url("./img/work/mockup_1280_2.png");
 }
 #section7 .container .s7_web .s7img9 {
-    background-image: url("../img/work/mockup_1920_4.png");
+    background-image: url("./img/work/mockup_1920_4.png");
 }
 /* SECTION 7 HOVER */
 #section7 .container .s7_web .s7_horizontal:hover {

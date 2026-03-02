@@ -20,7 +20,7 @@
 
     /* SECTION 1 */
     #section1 {
-        background-image: url("../img/work/mobile1.png");
+        background-image: url("./img/work/mobile1.png");
     }
     /* SECTION 2 */
     #section2 {
@@ -103,7 +103,7 @@
     /* SECTION 6 */
     #section6 .container .logo_area {
         height: 600px;
-        background-image: url("../logo/logo_area_mobile.png");
+        background-image: url("./logo/logo_area_mobile.png");
     }
     #section6 .container p {
         width: 100%;
@@ -146,7 +146,7 @@
     /* SECTION 7 IMAGE */
     #section7 .container .s7_web .s7img1 {
         height: 600px;
-        background-image: url("../logo/logofull_area_mobile.png");
+        background-image: url("./logo/logofull_area_mobile.png");
     }
     /* SECTION 7 HOVER */
     #section7 .container .s7_web .s7_horizontal:hover {
